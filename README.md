@@ -54,8 +54,8 @@ composer require-dev reyesoft/ci
 
 ### Tools
 
-* tslint
-* sass-lint
+* eslint (`js/rules/.eslintrc.json`)
+* sass-lint (`js/rules/.sass-lint.yml`, install `sass-lint` or use stylelint in your project)
 * prettier (ts, md and json files)
 
 ## Install
